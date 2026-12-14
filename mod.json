@@ -13,7 +13,7 @@
 	},
 	"id": "iliashdz.newbestjingle",
 	"name": "New Best Jingle",
-	"version": "v1.1.0",
+	"version": "v1.2.0",
 	"developer": "IliasHDZ",
 	"description": "Plays a sound effect (and can show an image) once you pass a new best",
 	"dependencies": {
@@ -49,9 +49,26 @@
 				"slider-step": 1
 			}
 		},
+		"trimStart": {
+			"name": "Trim Start (ms)",
+			"description": "Skips this many milliseconds from the start of the sound. Use it to cut silence at the beginning so the sound lines up with the death.",
+			"type": "int",
+			"default": 0,
+			"min": 0,
+			"max": 5000,
+			"control": {
+				"input": true,
+				"slider": true,
+				"arrows": true,
+				"big-arrows": true,
+				"arrow-step": 1,
+				"big-arrow-step": 10,
+				"slider-step": 1
+			}
+		},
 		"customSound": {
-			"name": "Custom Sound",
-			"description": "This setting allows you to choose a custom sound instead of the delta rune wierd route jingle",
+			"name": "Custom Sound 1",
+			"description": "A sound to play instead of the delta rune weird route jingle. If you leave it empty, slot 1 plays the default jingle.",
 			"type": "file",
 			"default": "No custom sound",
 			"control": {
@@ -69,8 +86,173 @@
 				]
 			}
 		},
+		"soundChance1": {
+			"name": "Sound 1 Chance",
+			"description": "How likely this sound is compared to the others. 100 and 50 means the first is twice as likely. 0 never picks it. Empty slots are never picked.",
+			"type": "int",
+			"default": 100,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"input": true,
+				"slider": true,
+				"arrows": true,
+				"big-arrows": true,
+				"arrow-step": 1,
+				"big-arrow-step": 5,
+				"slider-step": 1
+			}
+		},
+		"customSound2": {
+			"name": "Custom Sound 2",
+			"description": "Another sound that can be picked at random. Leave it empty to not use this slot.",
+			"type": "file",
+			"default": "No custom sound",
+			"control": {
+				"filters": [
+					{
+						"description": "Audio files",
+						"files": [
+							"*.mp3",
+							"*.wav",
+							"*.flac",
+							"*.oga",
+							"*.ogg"
+						]
+					}
+				]
+			}
+		},
+		"soundChance2": {
+			"name": "Sound 2 Chance",
+			"description": "How likely this sound is compared to the others. 100 and 50 means the first is twice as likely. 0 never picks it. Empty slots are never picked.",
+			"type": "int",
+			"default": 100,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"input": true,
+				"slider": true,
+				"arrows": true,
+				"big-arrows": true,
+				"arrow-step": 1,
+				"big-arrow-step": 5,
+				"slider-step": 1
+			}
+		},
+		"customSound3": {
+			"name": "Custom Sound 3",
+			"description": "Another sound that can be picked at random. Leave it empty to not use this slot.",
+			"type": "file",
+			"default": "No custom sound",
+			"control": {
+				"filters": [
+					{
+						"description": "Audio files",
+						"files": [
+							"*.mp3",
+							"*.wav",
+							"*.flac",
+							"*.oga",
+							"*.ogg"
+						]
+					}
+				]
+			}
+		},
+		"soundChance3": {
+			"name": "Sound 3 Chance",
+			"description": "How likely this sound is compared to the others. 100 and 50 means the first is twice as likely. 0 never picks it. Empty slots are never picked.",
+			"type": "int",
+			"default": 100,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"input": true,
+				"slider": true,
+				"arrows": true,
+				"big-arrows": true,
+				"arrow-step": 1,
+				"big-arrow-step": 5,
+				"slider-step": 1
+			}
+		},
+		"customSound4": {
+			"name": "Custom Sound 4",
+			"description": "Another sound that can be picked at random. Leave it empty to not use this slot.",
+			"type": "file",
+			"default": "No custom sound",
+			"control": {
+				"filters": [
+					{
+						"description": "Audio files",
+						"files": [
+							"*.mp3",
+							"*.wav",
+							"*.flac",
+							"*.oga",
+							"*.ogg"
+						]
+					}
+				]
+			}
+		},
+		"soundChance4": {
+			"name": "Sound 4 Chance",
+			"description": "How likely this sound is compared to the others. 100 and 50 means the first is twice as likely. 0 never picks it. Empty slots are never picked.",
+			"type": "int",
+			"default": 100,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"input": true,
+				"slider": true,
+				"arrows": true,
+				"big-arrows": true,
+				"arrow-step": 1,
+				"big-arrow-step": 5,
+				"slider-step": 1
+			}
+		},
+		"customSound5": {
+			"name": "Custom Sound 5",
+			"description": "Another sound that can be picked at random. Leave it empty to not use this slot.",
+			"type": "file",
+			"default": "No custom sound",
+			"control": {
+				"filters": [
+					{
+						"description": "Audio files",
+						"files": [
+							"*.mp3",
+							"*.wav",
+							"*.flac",
+							"*.oga",
+							"*.ogg"
+						]
+					}
+				]
+			}
+		},
+		"soundChance5": {
+			"name": "Sound 5 Chance",
+			"description": "How likely this sound is compared to the others. 100 and 50 means the first is twice as likely. 0 never picks it. Empty slots are never picked.",
+			"type": "int",
+			"default": 100,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"input": true,
+				"slider": true,
+				"arrows": true,
+				"big-arrows": true,
+				"arrow-step": 1,
+				"big-arrow-step": 5,
+				"slider-step": 1
+			}
+		},
 		"customImage": {
-			"name": "Custom Image",
+			"name": "Custom Image 1",
 			"description": "An image to show when you get a new best, together with the sound. It stays visible for the hold time, then fades out.",
 			"type": "file",
 			"default": "No custom image",
@@ -86,6 +268,169 @@
 					}
 				]
 			}
+		},
+		"imageChance1": {
+			"name": "Image 1 Chance",
+			"description": "How likely this image is compared to the others. 100 and 50 means the first is twice as likely. 0 never picks it. Empty slots are never picked.",
+			"type": "int",
+			"default": 100,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"input": true,
+				"slider": true,
+				"arrows": true,
+				"big-arrows": true,
+				"arrow-step": 1,
+				"big-arrow-step": 5,
+				"slider-step": 1
+			}
+		},
+		"customImage2": {
+			"name": "Custom Image 2",
+			"description": "Another image that can be picked at random. Leave it empty to not use this slot.",
+			"type": "file",
+			"default": "No custom image",
+			"control": {
+				"filters": [
+					{
+						"description": "Image files",
+						"files": [
+							"*.png",
+							"*.jpg",
+							"*.jpeg"
+						]
+					}
+				]
+			}
+		},
+		"imageChance2": {
+			"name": "Image 2 Chance",
+			"description": "How likely this image is compared to the others. 100 and 50 means the first is twice as likely. 0 never picks it. Empty slots are never picked.",
+			"type": "int",
+			"default": 100,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"input": true,
+				"slider": true,
+				"arrows": true,
+				"big-arrows": true,
+				"arrow-step": 1,
+				"big-arrow-step": 5,
+				"slider-step": 1
+			}
+		},
+		"customImage3": {
+			"name": "Custom Image 3",
+			"description": "Another image that can be picked at random. Leave it empty to not use this slot.",
+			"type": "file",
+			"default": "No custom image",
+			"control": {
+				"filters": [
+					{
+						"description": "Image files",
+						"files": [
+							"*.png",
+							"*.jpg",
+							"*.jpeg"
+						]
+					}
+				]
+			}
+		},
+		"imageChance3": {
+			"name": "Image 3 Chance",
+			"description": "How likely this image is compared to the others. 100 and 50 means the first is twice as likely. 0 never picks it. Empty slots are never picked.",
+			"type": "int",
+			"default": 100,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"input": true,
+				"slider": true,
+				"arrows": true,
+				"big-arrows": true,
+				"arrow-step": 1,
+				"big-arrow-step": 5,
+				"slider-step": 1
+			}
+		},
+		"customImage4": {
+			"name": "Custom Image 4",
+			"description": "Another image that can be picked at random. Leave it empty to not use this slot.",
+			"type": "file",
+			"default": "No custom image",
+			"control": {
+				"filters": [
+					{
+						"description": "Image files",
+						"files": [
+							"*.png",
+							"*.jpg",
+							"*.jpeg"
+						]
+					}
+				]
+			}
+		},
+		"imageChance4": {
+			"name": "Image 4 Chance",
+			"description": "How likely this image is compared to the others. 100 and 50 means the first is twice as likely. 0 never picks it. Empty slots are never picked.",
+			"type": "int",
+			"default": 100,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"input": true,
+				"slider": true,
+				"arrows": true,
+				"big-arrows": true,
+				"arrow-step": 1,
+				"big-arrow-step": 5,
+				"slider-step": 1
+			}
+		},
+		"customImage5": {
+			"name": "Custom Image 5",
+			"description": "Another image that can be picked at random. Leave it empty to not use this slot.",
+			"type": "file",
+			"default": "No custom image",
+			"control": {
+				"filters": [
+					{
+						"description": "Image files",
+						"files": [
+							"*.png",
+							"*.jpg",
+							"*.jpeg"
+						]
+					}
+				]
+			}
+		},
+		"imageChance5": {
+			"name": "Image 5 Chance",
+			"description": "How likely this image is compared to the others. 100 and 50 means the first is twice as likely. 0 never picks it. Empty slots are never picked.",
+			"type": "int",
+			"default": 100,
+			"min": 0,
+			"max": 100,
+			"control": {
+				"input": true,
+				"slider": true,
+				"arrows": true,
+				"big-arrows": true,
+				"arrow-step": 1,
+				"big-arrow-step": 5,
+				"slider-step": 1
+			}
+		},
+		"imageStretch": {
+			"name": "Stretch Image to Fill Screen",
+			"description": "Stretches the image over the whole screen. It can look squashed or zoomed in, but it always fits the screen exactly. Image Size is ignored while this is on.",
+			"type": "bool",
+			"default": false
 		},
 		"imageSize": {
 			"name": "Image Size (%)",
