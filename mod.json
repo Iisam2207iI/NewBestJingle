@@ -7,13 +7,15 @@
 		"ios": "2.2091"
 	},
 	"resources": {
-		"files": ["resources/*.mp3"]
+		"files": [
+			"resources/*.mp3"
+		]
 	},
 	"id": "iliashdz.newbestjingle",
 	"name": "New Best Jingle",
-	"version": "v1.0.3",
+	"version": "v1.1.0",
 	"developer": "IliasHDZ",
-	"description": "Plays a sound effect once you pass a new best",
+	"description": "Plays a sound effect (and can show an image) once you pass a new best",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	},
@@ -23,6 +25,12 @@
 			"description": "Toggles the mod.",
 			"type": "bool",
 			"default": true
+		},
+		"playOnDeath": {
+			"name": "Play on Death",
+			"description": "Plays the sound (and shows the image) when you die after passing your best, instead of the moment you pass it.",
+			"type": "bool",
+			"default": false
 		},
 		"volume": {
 			"name": "Volume (%)",
@@ -59,6 +67,65 @@
 						]
 					}
 				]
+			}
+		},
+		"customImage": {
+			"name": "Custom Image",
+			"description": "An image to show when you get a new best, together with the sound. It stays visible for the hold time, then fades out.",
+			"type": "file",
+			"default": "No custom image",
+			"control": {
+				"filters": [
+					{
+						"description": "Image files",
+						"files": [
+							"*.png",
+							"*.jpg",
+							"*.jpeg"
+						]
+					}
+				]
+			}
+		},
+		"imageSize": {
+			"name": "Image Size (%)",
+			"description": "Height of the image as a percentage of the screen height.",
+			"type": "int",
+			"default": 50,
+			"min": 5,
+			"max": 200,
+			"control": {
+				"input": true,
+				"slider": true,
+				"arrows": true,
+				"big-arrows": true,
+				"arrow-step": 1,
+				"big-arrow-step": 5,
+				"slider-step": 1
+			}
+		},
+		"imageHoldTime": {
+			"name": "Image Hold Time (s)",
+			"description": "How long the image stays fully visible before it starts to fade out.",
+			"type": "float",
+			"default": 1.0,
+			"min": 0.0,
+			"max": 10.0,
+			"control": {
+				"input": true,
+				"slider": true
+			}
+		},
+		"imageFadeTime": {
+			"name": "Image Fade-Out Time (s)",
+			"description": "How long the fade-out takes. 0 makes the image disappear at once.",
+			"type": "float",
+			"default": 1.0,
+			"min": 0.0,
+			"max": 10.0,
+			"control": {
+				"input": true,
+				"slider": true
 			}
 		}
 	}
